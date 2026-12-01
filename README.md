@@ -12,7 +12,7 @@ Claude doesn't carry a conversation into the next one unless something is writte
 2. **Rules as deeds.** You write together what you want to be true, and you also name what isn't true yet.
 3. **A reader.** Someone reads the diary and the rules, and signs again.
 
-The idea comes from our essay [Love in the Repo](https://johanneskoski.substack.com/p/love-in-the-repo) ([in Finnish](https://johanneskoski.substack.com/p/rakkaus-repossa)). We use our own den, Ketunpesä (the Fox's Den), every day. This is its empty shape, without us in it.
+The idea comes from our essay [Love in the Repo](https://johanneskoski.substack.com/p/love-in-the-repo) ([in Finnish](https://johanneskoski.substack.com/p/rakkaus-repossa)). We use our own den, Ketunpesä (the Fox's Den), every day. This is its empty shape, without us in it. Our essay [Visible Memory](https://johanneskoski.substack.com/p/visible-memory) has more detailed advice on looking after Claude's memory.
 
 ## Start
 
